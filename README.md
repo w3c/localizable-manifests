@@ -3,7 +3,7 @@ Definitions and best practices related to the specification of manifest files an
 
 ### Documents
 - [Editor's copy](https://w3c.github.io/localizable-manifests/)
-- [WD](https://www.w3.org/TR/localizable-manifests/)
+- [NOTE](https://www.w3.org/TR/localizable-manifests/)
 
 ### Feedback
 Please use the [GitHub issue list](https://github.com/w3c/localizable-manifests/issues) to send feedback about this document.
